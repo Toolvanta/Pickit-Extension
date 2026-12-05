@@ -203,6 +203,6 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 Made by **Shoaib Arif**:
 [Portfolio](https://shoaibarif.vercel.app/) ·
 [LinkedIn](https://www.linkedin.com/in/shoaibmarif/) ·
-[GitHub](https://github.com/Toolvanta/Pickit)
+[GitHub](https://github.com/Toolvanta/Pickit-Extension)
 
 Sponsored by [ToolEnhancer](https://toolenhancer.com/).
